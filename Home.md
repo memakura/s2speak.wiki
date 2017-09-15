@@ -7,7 +7,7 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
 
 
 ## インストール方法
-1. https://github.com/memakura/s2speech/blob/master/dist/s2speech-0.3-amd64.msi にて [Download] を選びます．
+1. https://github.com/memakura/s2speech/releases にて s2speech-(バージョン番号)-amd64.msi を選びます．
     - msiファイルおよびインストールされるファイル一式はいずれもサイズが大きいので注意してください（100MB以上は必要です！）
 1. ダウンロードされた msi ファイルを実行します．
     1. Windows8以上では「WindowsによってPCが保護されました」と出る場合があるので，[詳細情報] をクリックして [実行] してください．
@@ -19,6 +19,9 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
 - デスクトップ上の s2speech を実行するとコマンドプロンプト（黒い画面）が出てきます．そこに「==== Running on http://127.0.0.1:50210 ====」が表示されれば起動完了です．
     1. 正しく起動されていれば，Scratch の「その他」ブロックの s2speechにて赤丸から緑丸になります．
     1. なおコマンドプロンプトには，インストール先フォルダの s2speech\htsvoices\voices.cfg で登録されている「声の番号 : 声の名前」のリストが起動時に表示されます．
+
+## s2speechの終了方法
+- 実行時に開いたコマンドプロンプトで `Ctrl+C` を押すか，[X]マークで閉じてください．
 
 ## Scratchでのプロジェクトの作り方
 - 以下のデモが参考になります．
