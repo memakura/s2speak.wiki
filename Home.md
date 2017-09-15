@@ -1,5 +1,5 @@
 # s2speech の使い方
-scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk という音声合成を使っています)．
+scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk という音声合成エンジンを使っています)．
 
 ひとまず Windows (64bit) 版です．
 
@@ -50,6 +50,12 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
     <dd>現在指定している音量を取り出せます．</dd>
 </dl>
 
+## 使用ポート
+speech2s は Scratchとの通信で 50210 番ポートを使用します．
+
+[音声認識 speech2s](https://github.com/memakura/speech2s) の使用ポートは 50211 および 10500 なので同時利用が可能です．組み合わせると音声対話システムを作成できます．
+
+
 ## 拡張機能：声の追加や変更 (htsvoices)
 インターネット上には .hts 形式の声のファイルが公開されていたりします．ここでは声のファイルの追加方法を説明します．
 1. 追加の .hts ファイルもしくはフォルダを "C:\Users\(ユーザ名)\AppData\Local\s2speech\htsvoices" に置き，同フォルダに voices.cfg を作成します．
@@ -57,6 +63,7 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
     - htsファイルの置き方や voices.cfg の作成は "C:\Program Files\s2speech\htsvoices" を参考にしてください．
     - s2speech実行時に，"C:\Program Files\s2speech\htsvoices" に追加する形で htsファイルが読み込まれます． (voice_id の番号も追加されて順にふられます．)
 1. 必要に応じて 00scratch\s2speech_JA.s2e をコピー・編集して使ってください．(voice_id の番号を追加する必要があります．)
+
 
 ## コード，辞書や声のファイルについて
 - nvdajp(https://github.com/nvdajp/nvdajp) というスクリーンリーダー(読み上げソフト)の開発コードの一部を使用しています．具体的には以下の通りです．
