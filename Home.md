@@ -23,9 +23,12 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
 ## s2speechの終了方法
 - 実行時に開いたコマンドプロンプトで `Ctrl+C` を押すか，[X]マークで閉じてください．
 
-## Scratchでのプロジェクトの作り方
+## デモおよびScratchでのプロジェクトの作り方
 - 以下のデモが参考になります．
     - "C:\Program Files\s2speech\00scratch/s2speech_demo.sb2"
+    - 旗を押すと全種類の声を聴けます．
+    - t を押すと時間を教えてくれます．
+    - d を押すと簡単な会話が始まります．
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. "C:\Program Files\s2speech\00scratch\s2speech_JA.s2e" を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
