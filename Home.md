@@ -1,5 +1,6 @@
 # s2speech の使い方
 scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk という音声合成を使っています)．
+
 ひとまず Windows (64bit) 版です．
 
 ![s2speech](https://github.com/memakura/s2speech/blob/master/images/ScratchSpeechSynth.png)
