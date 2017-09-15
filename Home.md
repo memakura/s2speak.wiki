@@ -53,7 +53,10 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
 ## 使用ポート
 speech2s は Scratchとの通信で 50210 番ポートを使用します．
 
-[音声認識 speech2s](https://github.com/memakura/speech2s) の使用ポートは 50211 および 10500 なので同時利用が可能です．組み合わせると音声対話システムを作成できます．
+[音声認識 speech2s](https://github.com/memakura/speech2s) の使用ポートは 50211 および 10500 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
+
+![音声認識との組み合わせ](https://github.com/memakura/s2speech/wiki/echoexample.png)
+
 
 
 ## 拡張機能：声の追加や変更 (htsvoices)
