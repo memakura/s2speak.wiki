@@ -7,7 +7,7 @@ scratch 2.0 (オフライン版) で音声合成ができます(OpenJTalk とい
 
 
 ## インストール方法
-1. https://github.com/memakura/s2speech/releases にて s2speech-(バージョン番号)-amd64.msi を選びます．
+1. https://github.com/memakura/s2speech/releases にて，Downloads にある s2speech-(バージョン番号)-amd64.msi をダウンロードします．
     - msiファイルおよびインストールされるファイル一式はいずれもサイズが大きいので注意してください（100MB以上は必要です！）
 1. ダウンロードされた msi ファイルを実行します．
     1. Windows8以上では「WindowsによってPCが保護されました」と出る場合があるので，[詳細情報] をクリックして [実行] してください．
