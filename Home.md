@@ -26,7 +26,7 @@
 
 ## デモおよびScratchでのプロジェクトの作り方
 - 以下のデモが参考になります．
-    - "C:\Program Files\s2speech\00scratch/s2speech_demo.sb2"
+    - "C:\Program Files\s2speech\00scratch\s2speech_demo.sb2"
     - 旗を押すと全種類の声を聴けます．
     - t を押すと時間を教えてくれます．
     - d を押すと簡単な会話が始まります．
