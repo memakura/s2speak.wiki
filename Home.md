@@ -50,7 +50,9 @@
     <dd>現在指定している音量を取り出せます．</dd>
 </dl>
 
-## 使用ポート
+## 他のモジュールとの組み合わせ
+- [対話システムの全体設計はこちら](https://memakura.github.io/dialogsystem/)
+
 speech2s は Scratchとの通信で 50210 番ポートを使用します．
 
 [音声認識 speech2s](https://github.com/memakura/speech2s/wiki) の使用ポートは 50211 および 10500 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．また，[Arduino を制御できる s2aio](https://github.com/memakura/s2aio/wiki) は 50209 を使用するため，LED や モータ制御，センサなどと組み合わせても面白そうです．
