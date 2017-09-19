@@ -1,0 +1,1 @@
+- [対話システム全体の設計方針はこちら](https://memakura.github.io/dialogsystem/)
