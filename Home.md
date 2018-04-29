@@ -59,7 +59,7 @@ s2listen は Scratchとの通信で 50210 番ポートを使用します．
 
 [音声認識 s2listen](https://github.com/memakura/s2listen/wiki) の使用ポートは 50211 および 10500 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．また，[Arduino を制御できる s2aio](https://github.com/memakura/s2aio/wiki) や [micro:bit用のs2microbit-ble](https://memakura.github.io/s2microbit-ble/) は 50209 を使用するため，LED や モータ制御，センサなどと組み合わせても面白そうです．
 
-<img width="500" alt="音声認識との組み合わせ" src="https://github.com/memakura/s2speak/wiki/echoexample.png">
+<img width="500" alt="音声認識との組み合わせ" src="https://github.com/memakura/s2listen/wiki/echoexample.png">
 
 
 
