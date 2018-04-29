@@ -1,4 +1,4 @@
-[(English)](README_EN.md)
+[(English)](https://github.com/memakura/s2speak/wiki/README_EN)
 
 # s2speak の使い方
 - scratch 2.0 (オフライン版) で音声合成ができます．
