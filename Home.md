@@ -1,3 +1,5 @@
+[(English)](README_EN.md)
+
 # s2speak の使い方
 - scratch 2.0 (オフライン版) で音声合成ができます．
 - OpenJTalk という音声合成エンジンを使っています．
