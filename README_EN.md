@@ -1,3 +1,5 @@
+[(Japanese)](https://github.com/memakura/s2speak/wiki/HOME)
+
 # s2speak Installer
 Use OpenJTalk from scratch 2 offline editor
 
