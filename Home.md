@@ -29,12 +29,14 @@
 ## デモおよび Scratch でのプロジェクトの作り方
 - 以下のデモが参考になります．
     - "C:\Program Files\s2speak\00scratch\s2speak_demo.sb2"
+        - [s2speak_demo.sb2](https://github.com/memakura/s2speak/raw/master/00scratch/s2speak_demo.sb2)からもダウンロードできます．    
     - 旗を押すと全種類の声を聴けます．
     - t を押すと時間を教えてくれます．
     - d を押すと簡単な会話が始まります．
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. "C:\Program Files\s2speak\00scratch\s2speak_JA.s2e" を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
+        - [s2speak_JA.s2e](https://github.com/memakura/s2speak/raw/master/00scratch/s2speak_JA.s2e)からもダウンロードできます．（右クリックの「名前を付けてリンク先を保存」などで保存できます．）
 
 ## ブロックの説明
 <dl>
